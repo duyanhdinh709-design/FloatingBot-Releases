@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FloatingBot cho Windows</title>
+<meta name="description" content="Bot nhỏ nằm trên màn hình Windows, trò chuyện và làm việc giúp bạn. Miễn phí.">
+<meta property="og:title" content="FloatingBot cho Windows">
+<meta property="og:description" content="Bot nhỏ nằm trên màn hình, trò chuyện và làm việc giúp bạn.">
+<link rel="icon" href="pebble.svg">
+<style>
+:root{color-scheme:light dark;--bg:#fbfaf7;--text:#23302d;--dim:#5f6d69;--line:#e2e5df;--accent:#0d7a66;--on:#fff;--soft:#e3f3ee}
+@media(prefers-color-scheme:dark){:root{--bg:#1c1e1f;--text:#eceeed;--dim:#a3aba9;--line:#343839;--accent:#6fd3bd;--on:#10211d;--soft:#223a35}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "Segoe UI",system-ui,sans-serif}
+main{max-width:960px;margin:auto;padding:56px 24px 64px}
+.top{display:grid;grid-template-columns:1fr 330px;gap:56px;align-items:center}
+.bot{width:96px;height:96px;border-radius:26px}
+h1{margin:18px 0 10px;font-size:40px;line-height:1.15;text-wrap:balance}
+p{margin:0 0 14px}.dim{color:var(--dim);font-size:15px}
+.get{display:inline-block;margin:14px 0 12px;padding:16px 38px;border-radius:16px;background:var(--accent);color:var(--on);font-size:21px;font-weight:600;text-decoration:none}
+.get:hover{filter:brightness(1.08)}.get:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+.shot{width:100%;border-radius:18px;box-shadow:0 0 0 1px var(--line),0 18px 44px #0003}
+h2{margin:60px 0 14px;font-size:25px}
+ol{margin:0;padding-left:24px}li{margin:12px 0;padding-left:6px}
+.note{margin-top:26px;padding:16px 20px;border-radius:14px;background:var(--soft)}
+footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
+a{color:var(--accent)}
+@media(max-width:760px){main{padding-top:32px}.top{grid-template-columns:1fr;gap:32px}h1{font-size:32px}.shot{max-width:330px;display:block;margin:auto}}
+</style>
+</head>
+<body>
+<main>
+<div class="top">
+<div>
+<img class="bot" src="pebble.svg" alt="">
+<h1>Bot nhỏ ngay trên màn hình của bạn</h1>
+<p>Trò chuyện, hỏi bài, nhờ làm tệp hay cả một trang web. Dùng được bằng tài khoản Google miễn phí.</p>
+<a class="get" href="https://github.com/duyanhdinh709-design/FloatingBot-Releases/releases/latest/download/FloatingBot-Setup.exe">Tải về cho Windows</a>
+<p class="dim">Miễn phí, khoảng 116 MB, dành cho Windows 10 và 11 (64-bit).</p>
+</div>
+<img class="shot" src="chat.jpg" alt="Khung chat của FloatingBot">
+</div>
+<h2>Cài trong 3 bước</h2>
+<ol>
+<li><b>Mở tệp vừa tải</b> trong thư mục Tải xuống. Nếu trình duyệt hỏi, chọn <b>Giữ lại</b>.</li>
+<li><b>Windows hiện bảng xanh?</b> Bấm <b>Thông tin thêm</b>, rồi <b>Vẫn chạy</b>. Bảng này hiện vì ứng dụng chưa mua chữ ký số.</li>
+<li><b>Chờ khoảng 10 giây.</b> Bot tự hiện ra, mời bạn xem hướng dẫn có hình và giúp kết nối AI.</li>
+</ol>
+<p class="note"><b>Lần sau mở lại:</b> bấm đúp biểu tượng <b>FloatingBot</b> trên màn hình Desktop. Bản mới được tải tự động.</p>
+<footer lang="en">
+<p><b>English:</b> a small desktop bot for Windows that chats and works for you. Press the green button, open the file, and if Windows shows a blue warning choose <b>More info</b>, then <b>Run anyway</b>. The app also speaks English, Japanese, French and Chinese.</p>
+<a href="https://github.com/duyanhdinh709-design/FloatingBot-Releases/releases">Tất cả phiên bản / All versions</a>
+</footer>
+</main>
+</body>
+</html>

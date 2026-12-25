@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9f3ec"/><stop offset="1" stop-color="#8fd6c4"/></linearGradient>
+    <linearGradient id="stone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8b98a5"/><stop offset="1" stop-color="#5d6a78"/></linearGradient>
+  </defs>
+  <rect width="128" height="128" fill="url(#bg)"/>
+  <ellipse cx="64" cy="104" rx="38" ry="5" fill="#2c8573" opacity=".28"/>
+  <path d="M22 76c0-26 19-44 44-44 24 0 41 17 41 41 0 21-15 31-43 31-27 0-42-9-42-28z" fill="url(#stone)"/>
+  <path d="M38 52c6-8 14-12 23-12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+  <path d="M66 32c0-8 4-14 11-17" fill="none" stroke="#2c8573" stroke-width="4" stroke-linecap="round"/>
+  <path d="M76 16c6-6 14-6 19-2-4 7-12 9-19 2z" fill="#3fa88f"/>
+  <circle cx="48" cy="70" r="6.500" fill="#1d252d"/><circle cx="82" cy="70" r="6.500" fill="#1d252d"/>
+  <circle cx="50.200" cy="67.600" r="2.200" fill="#fff"/><circle cx="84.200" cy="67.600" r="2.200" fill="#fff"/>
+  <path d="M59 77c2 4 10 4 12 0" fill="none" stroke="#1d252d" stroke-width="3.500" stroke-linecap="round"/>
+  <ellipse cx="39" cy="81" rx="6" ry="3.500" fill="#ff9e9e" opacity=".75"/><ellipse cx="91" cy="81" rx="6" ry="3.500" fill="#ff9e9e" opacity=".75"/>
+</svg>
